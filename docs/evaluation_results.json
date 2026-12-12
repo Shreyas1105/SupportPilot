@@ -1,0 +1,120 @@
+{
+  "retrieval_mode": "tfidf_fallback",
+  "positive_queries": 84,
+  "negative_queries": 20,
+  "hit_at_1": 0.857,
+  "hit_at_3": 0.929,
+  "false_accept_rate": 0.15,
+  "grounded_rate": 0.929,
+  "steps_with_sources_rate": 0.929,
+  "escalation_rate": 0.214,
+  "pipeline_ms": {
+    "p50": 3.8,
+    "p95": 4.0,
+    "max": 132.1
+  },
+  "retrieval_misses": [
+    {
+      "query": "VPN keeps disconnecting every ten minutes when I work from home",
+      "expected": "VPN Connection Failure",
+      "got": [
+        "VPN Keeps Disconnecting",
+        "VPN Stuck on Connecting"
+      ]
+    },
+    {
+      "query": "Outlook has not received any new emails since Monday",
+      "expected": "Outlook Email Not Syncing",
+      "got": [
+        "Not Receiving Emails",
+        "Outlook Email Not Syncing",
+        "Outlook Crashes on Start or Profile Is Corrupted"
+      ]
+    },
+    {
+      "query": "I clicked on a link in a fake invoice email",
+      "expected": "Reporting a Phishing Email",
+      "got": [
+        "Fake Invoice or Urgent Payment Request",
+        "Reporting a Phishing Email",
+        "Clicked a Suspicious Link or Opened a Suspicious Attachment"
+      ]
+    },
+    {
+      "query": "I do not get the MFA code on my phone",
+      "expected": "Multi-Factor Authentication Code Not Arriving",
+      "got": [
+        "Setting Up Multi-Factor Authentication on a New Phone",
+        "Multi-Factor Authentication Code Not Arriving",
+        "Forgot Password: Self-Service Reset"
+      ]
+    },
+    {
+      "query": "need Adobe Acrobat installed on my laptop",
+      "expected": "Software Installation Request",
+      "got": [
+        "PDF Will Not Open or Adobe Acrobat Errors"
+      ]
+    },
+    {
+      "query": "my laptop disconnects from the corporate wifi every few minutes",
+      "expected": "Wi-Fi Keeps Disconnecting",
+      "got": [
+        "Laptop Will Not Power On"
+      ]
+    },
+    {
+      "query": "internet works but the intranet says server DNS address could not be found",
+      "expected": "Cannot Reach Internal Websites or DNS Errors",
+      "got": []
+    },
+    {
+      "query": "the attachment is too large and outlook will not send it",
+      "expected": "Email Attachment Too Large or Blocked",
+      "got": [
+        "Cannot Send Email or Messages Stuck in Outbox",
+        "Email Attachment Too Large or Blocked"
+      ]
+    },
+    {
+      "query": "chrome is very slow and keeps crashing on some pages",
+      "expected": "Browser Running Slowly or Crashing",
+      "got": [
+        "Application Crashing",
+        "Computer Freezing or Very Slow to Start",
+        "VPN Slow Performance"
+      ]
+    },
+    {
+      "query": "please order a new ergonomic keyboard and mouse for my desk",
+      "expected": "Request New Equipment or Replacement Hardware",
+      "got": [
+        "Keyboard or Mouse Not Responding"
+      ]
+    },
+    {
+      "query": "I clicked a link in a strange email and it asked for my password",
+      "expected": "Clicked a Suspicious Link or Opened a Suspicious Attachment",
+      "got": [
+        "Reporting a Phishing Email",
+        "Clicked a Suspicious Link or Opened a Suspicious Attachment",
+        "Outlook Keeps Asking for Password"
+      ]
+    },
+    {
+      "query": "someone phoned claiming to be IT and asked me for my password",
+      "expected": "Suspicious Phone Call or Message Asking for Credentials",
+      "got": [
+        "Outlook Keeps Asking for Password",
+        "Suspicious Phone Call or Message Asking for Credentials",
+        "Password Expired"
+      ]
+    }
+  ],
+  "false_accepts": [
+    "SAP invoice posting error in finance module",
+    "need a new office chair",
+    "need stationery for the team"
+  ],
+  "note": "Latency is for the offline engine (no network). Cloud-LLM latency adds the API round trip."
+}

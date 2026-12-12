@@ -1,0 +1,2 @@
+class IntegrationError(RuntimeError):
+    pass

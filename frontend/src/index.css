@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+html, body, #root { min-height: 100%; }
+body { @apply bg-page font-sans text-heading antialiased; }
+
+@layer components {
+  /* "glass" is the standard white card. Real frosted glass is used on the top bar and the sign-in screens. */
+  .glass { @apply rounded-2xl border border-line bg-card shadow-card; }
+  .frost { @apply border border-white/60 bg-white/70 shadow-pop backdrop-blur-xl; }
+  .ai-panel { @apply rounded-2xl border border-line bg-ai shadow-card; }
+  .field {
+    @apply w-full rounded-xl border border-[#DCCAC0] bg-white px-3.5 py-2.5 text-[15px] text-heading placeholder:text-secondary/90
+           transition focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/25;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition
+           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary { @apply btn bg-heading text-white shadow-sm hover:bg-primary-hover; }
+  .btn-ghost { @apply btn border border-line bg-white text-heading hover:bg-page; }
+  .label { @apply mb-1.5 block text-sm font-medium text-heading; }
+  .muted { @apply text-secondary; }
+}
+
+a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visible { outline: 2px solid #345A93; outline-offset: 2px; }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: #CEB9AF; border-radius: 10px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+.rail {
+  @apply w-60 shrink-0 flex-col bg-sidebar px-3 py-5 text-page;
+  height: 100dvh;
+}
+.rail nav { scrollbar-width: thin; scrollbar-color: #856658 transparent; }
+.nav-item { @apply flex items-center gap-3 rounded-xl px-3 py-2 text-sm font-medium transition-colors; }
+.nav-item:hover { @apply bg-ai text-primary-hover; }
+.nav-item.active { @apply bg-ai font-semibold text-primary-hover; }
+.rail .nav-item:hover { @apply bg-white/10 text-white; }
+.rail .nav-item.active { @apply bg-ai text-heading; box-shadow: inset 4px 0 #6089C9; }
+.rail .nav-item.active svg { @apply text-primary-hover; }
+.rail :focus-visible { outline-color: #B1C9EB; }
+body:has(dialog[open]) { overflow: hidden; }
+.auth .field, .auth .btn-primary { min-height: 48px; }
+.stat { min-width: 0; }
+.metrics .stat:first-child { @apply bg-sidebar text-white; }
+.metrics .stat:first-child :is(.text-secondary, .text-heading) { @apply text-page; }
+.metrics .stat:first-child .bg-ai { @apply bg-primary; }
+.metrics .stat:first-child svg { @apply text-white; }
+.ticket-row, main { overflow-wrap: anywhere; }
+main button, main .btn { overflow-wrap: normal; }
+main section, main .grid > * { min-width: 0; }
+@media (max-width: 767px) {
+  .field { font-size: 16px; }
+  .metrics .stat:first-child { grid-column: 1 / -1; }
+}

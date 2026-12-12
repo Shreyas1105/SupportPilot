@@ -1,0 +1,161 @@
+subject,description,category
+Wifi super slow on 4th floor,Since Monday the wireless in the east wing crawls. Pages take forever and my teams call keeps freezing. Colleagues next to me see the same.,Network
+no connection to the internet,"My PC says Ethernet unplugged although the cable is clearly in. I swapped the cable and the wall socket, still nothing.",Network
+Cannot open intranet,I can browse google but the company intranet gives 'server DNS address could not be found'.,Network
+Drive X: disappeared,The mapped network drive for the team share is gone from Explorer and clicking the old shortcut says the network path was not found.,Network
+Router in meeting room 2,"The meeting room network keeps dropping every few minutes, we cannot hold a presentation.",Network
+IP conflict warning,Windows shows another computer on this network has the same IP address. Internet works then fails.,Network
+Guest wifi code not working,Our visitor tried the guest network with the code from reception and it keeps asking to sign in again.,Network
+High ping and packet loss,Latency to everything is above 400ms in the afternoon and there is packet loss when I run ping. Remote desktop is unusable.,Network
+Proxy error on every website,Chrome shows ERR_PROXY_CONNECTION_FAILED for all sites since I came back from the other office.,Network
+Yellow triangle on network icon,Connected to the office network but it says limited connectivity and no internet access.,Network
+Network down in the whole warehouse,Scanners and PCs in the warehouse lost the network about 20 minutes ago. Switch lights look off.,Network
+Cannot reach file server from home office,From my home I can't reach the file server by name though my internet works fine.,Network
+Slow downloads,"Downloading anything from the shared storage is slow today, 100 KB per second. It was fine last week.",Network
+Ethernet keeps disconnecting,My wired connection drops for a few seconds every few minutes and then comes back.,Network
+wifi password rejected,I changed nothing but the wireless network now rejects my credentials after the weekend.,Network
+Can't connect to office wifi with new phone,My new phone sees the office SSID but fails with 'unable to join the network'.,Network
+DNS issues,nslookup for our internal domain times out on my laptop while colleagues resolve it fine.,Network
+Port on desk 14 dead,"The network socket at desk 14 does not give a link light, nothing connects there.",Network
+Slow network when many people join video calls,Whenever the whole team is in Zoom the connection becomes unusable for everyone on our floor.,Network
+Switch in server room beeping,The access switch near the print room is rebooting repeatedly and users on that segment lose connection.,Network
+VPN won't connect,I click connect on the VPN client and after a minute it says the connection attempt timed out.,VPN
+GlobalProtect login failed,"Entered my username and password in GlobalProtect and it replies authentication failed, but my laptop login works.",VPN
+VPN drops every 10 min,"Working from home, my VPN tunnel disconnects roughly every ten minutes and I have to reconnect each time.",VPN
+Connected to VPN but cant see servers,"The client shows connected and green, however I cannot open any internal server or RDP session.",VPN
+Cisco AnyConnect not installing,The AnyConnect installer rolls back at the end with error 1603 on my new laptop.,VPN
+vpn certificate expired,VPN says my machine certificate is no longer valid so I can't connect from outside.,VPN
+Slow VPN,"Everything through the VPN is extremely slow today, even opening a small spreadsheet takes minutes.",VPN
+FortiClient stuck at 98%,The FortiClient connection hangs at 98 percent and then fails.,VPN
+VPN works on phone not laptop,I can connect to the company VPN from my phone but the same account fails on my laptop.,VPN
+Cannot use VPN after Windows update,Since the update the VPN adapter is missing and the client reports no network adapter.,VPN
+Remote access tunnel unavailable for the sales team,Several of us in sales get 'gateway not responding' on the VPN since this morning.,VPN
+New VPN profile missing,After the laptop refresh there is no company profile in the VPN client.,VPN
+VPN asks for MFA twice,I approve the prompt on my phone for the VPN and then it asks again and fails.,VPN
+VPN blocks my home printer,When connected to the VPN my laptop cannot print to the printer in my house.,VPN
+Cannot reach internet when on VPN,"Once the VPN connects, websites stop loading but internal sites work.",VPN
+Need VPN access set up,I am starting remote work next week and need the VPN client and a profile on my laptop.,VPN
+VPN error 800,My VPN client shows error 800 unable to establish the connection.,VPN
+VPN disconnects when switching wifi,Moving between the office wifi and my hotspot kills the VPN session every time.,VPN
+Company VPN down,"Nobody on my team can connect to the VPN since 8 am, the gateway seems unreachable.",VPN
+Slow file copy over VPN,Copying a file from the share over the VPN runs at a crawl and often fails halfway.,VPN
+Outlook not receiving mail,"My inbox has not updated since yesterday afternoon, colleagues say they emailed me.",Email
+Cannot send emails,"Messages just sit in my Outbox with a send error, the outbox shows 3 items.",Email
+Shared mailbox disappeared,The finance shared mailbox is no longer listed in my Outlook after the update.,Email
+Mailbox is full,Outlook says my mailbox has reached its size limit and I cannot send or receive.,Email
+Outlook keeps crashing on open,"Outlook closes itself two seconds after I open it, this started this morning.",Email
+Calendar invites missing,Meeting invitations from my manager are not appearing on my calendar.,Email
+outlook asks for password again and again,A credential box pops up in Outlook every few minutes even after I enter the correct password.,Email
+Out of office reply not working,I set an automatic reply but senders are not getting it.,Email
+Email stuck in outbox with attachment,A 30MB attachment will not send and blocks other emails behind it.,Email
+Distribution list rejecting my message,I get a delivery failure when I email the all-staff list.,Email
+Important emails going to spam,Messages from a supplier land in my junk folder every time.,Email
+Cannot add second mailbox,I need my team's mailbox in Outlook but it fails to add with an error.,Email
+Email sync on phone not working,"My work email on the phone stopped syncing, the Outlook app says it is trying to connect.",Email
+Outlook signature disappeared,My email signature is gone from new messages since the profile was recreated.,Email
+Delayed emails,"Emails I send arrive hours late, people complain.",Email
+Cannot open attachments in Outlook,Outlook says the file is blocked and I can't open the attached spreadsheet.,Email
+Recall sent message,I sent an email with the wrong figures to a customer. Can it be recalled?,Email
+Outlook search returns nothing,Search in Outlook finds no results even for mail I can see.,Email
+Meeting room calendar showing busy,The booking calendar for room 5 shows busy all day though no meetings are scheduled.,Email
+Bounce back: mailbox unavailable,My message to the customer bounced with 'mailbox unavailable' but the address is right.,Email
+Excel crashes when opening big file,"Excel freezes and then closes whenever I open the quarterly model, around 40 MB.",Software
+Teams keeps freezing,Microsoft Teams hangs during calls and I have to kill it from task manager.,Software
+Need Adobe Acrobat installed,"Please install Acrobat Pro on my laptop, I need it to edit contracts.",Software
+Windows update stuck at 30%,The update has been at 30 percent since last night and the PC is unusable.,Software
+Word document will not open,"Word says the file is corrupt and cannot be opened, it contained a week of work.",Software
+Office says product not activated,All Office apps show a banner that the product is unlicensed and I can only read documents.,Software
+Chrome is very slow,"The browser takes ages to open pages and the fan runs hard, only Chrome is affected.",Software
+Cannot install application,I need to install the data analysis tool but the installer asks for administrator rights.,Software
+Zoom camera not detected,"In Zoom there are no camera options, the list is empty.",Software
+SAP login throws error,The finance application shows 'cannot connect to the application server' when I try to log on.,Software
+Software update failing,The accounting app fails to update and rolls back with an error code.,Software
+PDF reader crashes,My PDF reader closes whenever I open documents bigger than a few pages.,Software
+Slack not loading messages,Slack opens but channels stay empty and show a spinner.,Software
+Cannot open Visual Studio project,Visual Studio throws a license error and refuses to open the solution.,Software
+Need Python installed,Could you install Python 3.11 and VS Code on my machine for the data team?,Software
+Excel macro not working,"My macros stopped working after the update, security blocks them.",Software
+App crashes on startup,The CRM desktop application crashes right at launch with an unhandled exception message.,Software
+Teams meeting audio echo,Everyone hears an echo of themselves in our Teams meetings since the latest app update.,Software
+Software licence request,"I need a licence for the design tool, my manager approved it.",Software
+Windows keeps restarting for updates,"My PC restarts for updates in the middle of the day, can this be scheduled?",Software
+Laptop won't turn on,"I press the power button and nothing happens, charger light is on.",Hardware
+Printer offline,The printer near the kitchen shows offline and nobody can print.,Hardware
+Monitor no signal,My second monitor says no signal from the docking station but the laptop screen works.,Hardware
+Keyboard keys not working,"Several keys on my laptop keyboard stopped responding, spacebar and E.",Hardware
+Mouse is lagging,"The wireless mouse cursor jumps and lags, a new battery did not help.",Hardware
+Laptop battery dies in 30 minutes,My laptop battery drains very fast and shuts off at 40 percent.,Hardware
+Paper jam in printer,There is a paper jam in the printer on the 2nd floor and the error stays after I removed the paper.,Hardware
+Docking station not detected,My dock does not power the monitors or the keyboard anymore.,Hardware
+Webcam shows black screen,The built-in camera is black in every application.,Hardware
+Headset microphone not working,People cannot hear me through my USB headset though the headphones work.,Hardware
+Laptop screen cracked,"I dropped my laptop and the screen has a crack across the middle, need a replacement.",Hardware
+Laptop overheating,"The laptop gets really hot and the fan sounds like a jet engine, it shuts down sometimes.",Hardware
+Need a new ergonomic mouse,"Request new ergonomic mouse and keyboard for my desk, I have wrist pain.",Hardware
+Blue screen error,My computer showed a blue screen with a stop code and restarted twice today.,Hardware
+Scanner not working,The office scanner is not detected by any PC.,Hardware
+USB ports dead,None of the USB ports on my laptop are recognising devices.,Hardware
+Request replacement charger,My laptop charger cable is frayed and sparks sometimes. I need a new one.,Hardware
+Printer prints blank pages,Every print job comes out as blank paper and the toner is new.,Hardware
+Computer is extremely slow,My desktop takes ten minutes to boot and freezes while I work.,Hardware
+Projector in boardroom has no image,The projector turns on but shows no picture from any laptop.,Hardware
+Account locked,I entered the wrong password a few times and now my account is locked.,Access
+Forgot my password,I have forgotten my password and the self service page does not send the code.,Access
+MFA codes not arriving,I'm not receiving the authentication code by text when I sign in.,Access
+"New phone, need MFA reset",I got a new phone and cannot approve sign-ins anymore. Please reset my authenticator.,Access
+Need access to finance folder,"Please give me access to the finance shared folder, my manager agreed.",Access
+Access denied on SharePoint site,I get an access denied message when I open the HR team site.,Access
+New starter account,A new employee starts Monday in marketing and needs an account and the standard applications.,Access
+Remove access for leaver,"Dev left the company on Friday, please disable his account and access.",Access
+Password expired,Windows says my password has expired but the change screen will not accept the new one.,Access
+Login loop to the portal,When I sign in to the portal it keeps redirecting me back to the login page.,Access
+Need admin rights on my laptop,Please grant me local administrator rights to install development tools.,Access
+Cannot log in to the HR system,My credentials for the HR portal are rejected although they worked last week.,Access
+Permissions after role change,"I moved from sales to finance and still see the old team's folders, not the finance ones.",Access
+Access to project database,I need read access to the reporting database for a project starting Monday.,Access
+Unlock my user ID,"Please unlock my user id, the system says too many failed attempts.",Access
+Contractor needs temporary access,An external contractor needs access to the project folder for two weeks.,Access
+SSO error invalid token,Single sign on gives 'invalid token' for the expenses application.,Access
+Share the team calendar with me,"I am not able to view my team's shared resources, can you add me to the group?",Access
+Not able to sign in on new laptop,On the new laptop my usual account says the username or password is incorrect.,Access
+Need access to the source code repo,Please give me write access to the backend repository.,Access
+Phishing email received,I got an email that looks like it is from the CEO asking me to buy gift cards. It looks fake.,Security
+I clicked a link in a suspicious email,"I clicked on a link in an email about an unpaid invoice and it opened a login page, then I closed it.",Security
+Ransomware message on my screen,My files have a strange extension and a note demands bitcoin to unlock them.,Security
+Antivirus found a trojan,The antivirus popped up with a trojan detection and could not remove it.,Security
+Laptop stolen,"My laptop bag was stolen from my car last night, it has company data on it.",Security
+Lost my phone with company email,I lost my phone on the train and it has my work email and authenticator on it.,Security
+Unknown login from another country,I received an alert that my account signed in from a country I have never visited.,Security
+Email sent to wrong person,I accidentally sent a spreadsheet with customer personal data to an external address.,Security
+Suspicious USB stick,"I found a USB stick in the car park labelled payroll, I have not plugged it in.",Security
+Fake invoice asking for payment,"Finance got an invoice with new bank details from a supplier, seems like a scam.",Security
+Someone called asking for my password,A person claiming to be from IT phoned me and asked for my password and a code.,Security
+My account was hacked,Colleagues received strange emails sent from my account that I did not write.,Security
+Possible data breach,A customer reports seeing another customer's data in our portal.,Security
+Virus warning on my pc,A red virus warning appeared on my screen telling me to call a number.,Security
+Malware suspected,My computer is opening pop ups and the browser homepage changed by itself.,Security
+Unauthorised access to shared files,I see that someone outside my team has been opening our confidential folder.,Security
+Report suspicious text message,I received a text pretending to be from our bank with a link to verify an account.,Security
+Password found on the dark web,A monitoring service says my work email and password appear in a leaked database.,Security
+Phishing simulation or real?,"An email asks me to reset my password through a link, sender domain looks slightly off, is it real?",Security
+Encrypted files on file server,"Several files on the department share are renamed and cannot be opened, we suspect encryption by malware.",Security
+Please recommend a place to visit in Bangalore,I'm visiting for the weekend and want a few ideas for sightseeing.,General IT
+Where is the cafeteria,Can someone tell me which floor the cafeteria is on?,General IT
+Need a parking permit,How do I apply for a parking space at the office?,General IT
+Book a meeting room,Please book the boardroom for Thursday at 3pm.,General IT
+Leave request,I would like to apply for five days of annual leave in December.,General IT
+Salary slip not received,"I did not get my payslip this month, who should I contact?",General IT
+Help,Something is wrong with my computer.,General IT
+urgent please,Need help asap.,General IT
+Office temperature,"It is freezing on the third floor, can someone fix the air conditioning?",General IT
+Order stationery,I need new notebooks and pens for my team.,General IT
+Team lunch suggestion,Any suggestions for where we should have the team lunch on Friday?,General IT
+Question about travel policy,What is the daily allowance for travel to Mumbai?,General IT
+Not sure who to ask,I have a question but I don't know which department handles it.,General IT
+Change my desk location,Could I be moved to a desk near the window?,General IT
+Holiday calendar,When is the next public holiday this year?,General IT
+IT problem,My thing is not working properly again.,General IT
+Weather forecast,Will it rain tomorrow? I plan to commute by bike.,General IT
+Feedback about the canteen food,The food in the canteen was cold today.,General IT
+Employee ID card replacement,"I lost my employee ID card, how do I get a new one?",General IT
+General enquiry,I have a general question about the office move next month.,General IT

@@ -1,0 +1,12 @@
+-r requirements-local.txt
+# Retrieval / RAG (the team's modules)
+chromadb>=0.5
+sentence-transformers>=3.0
+langchain-core>=0.3
+# Cloudflare Workers AI uses requests from requirements-local.txt.
+# Database
+supabase>=2.5
+psycopg[binary]>=3.1   # only for scripts.migrate_supabase
+# Tests
+pytest>=8.0
+httpx>=0.27

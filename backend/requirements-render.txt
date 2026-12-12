@@ -1,0 +1,3 @@
+-r requirements-local.txt
+# Workers AI uses HTTPS through requests (already in requirements-local.txt).
+supabase>=2.5
